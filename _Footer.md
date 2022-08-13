@@ -1,2 +1,2 @@
 ---
-Made with ❤️ in Ecuador and the World for 🦕 Community 
+The [DPM Wiki](https://github.com/dpmland/docs/wiki) 🌎 ❤️ 🦕  
